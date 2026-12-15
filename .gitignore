@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+package-lock.json
+yarn.lock
+
+# Runtime data
+tmp/
+temp/
+session/
+sessions/
+multi_sessions/
+backups/
+admin.txt
+google.txt
+data/admin.json
+
+# Secrets & environment
+.env
+.env.*
+!.env.example
+ngrok.txt
+
+# Logs
+*.log
+npm-debug.log*

@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en" data-theme="emerald">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Link your WhatsApp - KING OF BOTS</title>
+<meta name="description" content="Link your WhatsApp number to KING OF BOTS in under a minute. Choose your country, get an 8-character pairing code and finish in WhatsApp.">
+<meta property="og:type" content="website"><meta property="og:site_name" content="KING OF BOTS"><meta property="og:title" content="Link your WhatsApp - KING OF BOTS"><meta property="og:description" content="Link your WhatsApp number to KING OF BOTS in under a minute. Choose your country, get an 8-character pairing code and finish in WhatsApp.">
+<meta name="theme-color" content="#04120e">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M6 46 4 18l15 12 13-20 13 20 15-12-2 28z' fill='%23f6b93b'/%3E%3Crect x='6' y='48' width='52' height='8' rx='3' fill='%23f6b93b'/%3E%3Ccircle cx='32' cy='10' r='4' fill='%2319d3ff'/%3E%3Ccircle cx='4' cy='18' r='3.5' fill='%232f7bff'/%3E%3Ccircle cx='60' cy='18' r='3.5' fill='%232f7bff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700;800&family=DM+Sans:wght@400;500;700&family=Orbitron:wght@600;800&family=Rajdhani:wght@500;700&family=JetBrains+Mono:wght@400;700&family=Cinzel:wght@600;800&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/enhance.css"><link rel="stylesheet" href="/assets/enhance2.css"><link rel="stylesheet" href="/assets/enhance3.css">
+</head>
+<body data-page="pair">
+<div class="prog" id="prog"></div><div class="toast" id="toast" role="status"></div>
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="dr" aria-label="Menu">
+  <div class="dh"><a class="brand" href="/" data-nav><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#crown"/></svg>KING OF BOTS</a><button type="button" id="dx" aria-label="Close menu">&times;</button></div>
+  <a href="/" data-nav>Home</a><a href="/pair" data-nav>Link WhatsApp</a><a href="/create" data-nav>Create Bot</a><a href="/preview" data-nav>Preview</a><a href="/ai" data-nav>AI Support</a><a href="/commands" data-nav>Commands</a><a href="/learn" data-nav>Learn</a><a href="/docs" data-nav>Docs</a><a href="/support" data-nav>Support</a>
+  <a href="/admin" data-nav>Admin</a>
+  <div class="dt">Support</div><div class="fsup" id="dsup" style="padding:0 4px"></div>
+</aside>
+<div class="wrap">
+  <nav>
+    <div class="nl"><button class="snd mb" id="mb" type="button" aria-label="Open menu">&#9776;</button><a class="brand" href="/" data-nav style="text-decoration:none;color:inherit"><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#crown"/></svg>KING OF BOTS</a></div>
+    <div class="links"><a href="/" data-nav>Home</a><a href="/pair" data-nav>Link WhatsApp</a><a href="/create" data-nav>Create Bot</a><a href="/preview" data-nav>Preview</a><a href="/ai" data-nav>AI Support</a><a href="/commands" data-nav>Commands</a><a href="/learn" data-nav>Learn</a><a href="/docs" data-nav>Docs</a><a href="/support" data-nav>Support</a></div>
+    <a class="pill" href="/pair" data-nav>Link device</a>
+  </nav>
+  <main id="app">
+<div class="pg"><h1>Link your WhatsApp</h1><p class="pgl">Choose your country, type your number and get an 8-character pairing code. It takes less than a minute.</p>
+<div class="narrow"><div class="srvbox"><div class="srvh"><b>Choose a server</b><span>Every server connects to the same bot</span></div><div class="cpick spick" id="spick"><button type="button" class="cbtn" id="srvbtn" aria-haspopup="listbox"></button><div class="cmenu" id="srvmenu"><div class="clist" id="srvlist" role="listbox"></div></div></div></div>
+    <div class="card" id="formCard">
+      <div class="stp" id="stp"><span class="on"><b>1</b>Number</span><span><b>2</b>Code</span><span><b>3</b>Connected</span></div>
+      <label for="num">Country code &amp; WhatsApp number</label>
+      <div class="row">
+        <div class="cpick" id="cpick">
+          <button type="button" class="cbtn" id="cbtn" aria-haspopup="listbox"><span id="cflag">🇮🇳</span><span id="cdial">+91</span><span class="car">▾</span></button>
+          <div class="cmenu" id="cmenu"><input id="csearch" type="text" placeholder="Search country or code…" autocomplete="off"><div class="clist" id="clist" role="listbox"></div></div>
+        </div>
+        <input id="num" type="tel" inputmode="numeric" autocomplete="tel-national" placeholder="9876543210" maxlength="15">
+      </div>
+      <div class="hint">Type the number without the country code or a leading 0.</div>
+      <button class="main" id="go">Get pairing code</button>
+      <div class="msg" id="msg" role="alert"></div>
+    </div>
+
+    <div class="card codebox" id="codeCard">
+      <div class="lbl">Your pairing code</div>
+      <div class="code" id="code">----</div>
+      <div class="timer" id="timer"></div>
+      <button class="ghost" id="copy">Copy code</button>
+      <ol>
+        <li>Open <b>WhatsApp</b> on your phone</li>
+        <li>Go to <b>Settings → Linked devices → Link a device</b></li>
+        <li>Tap <b>Link with phone number instead</b></li>
+        <li>Enter the code above</li>
+      </ol>
+    </div>
+
+    <div class="card done" id="doneCard">
+      <div class="tick">✅</div>
+      <h2 style="margin:6px 0">Connected!</h2>
+      <div class="sub">Your bot is live. Send <b>.menu</b> in any chat to see what it can do.</div>
+    </div>
+  </div>
+<section>
+    <h2>How it works</h2>
+    <ol class="steps">
+      <li><div><b>Enter your number</b><span>Pick your country and type your WhatsApp number.</span></div></li>
+      <li><div><b>Get your code</b><span>You receive an 8-character pairing code within a few seconds.</span></div></li>
+      <li><div><b>Link in WhatsApp</b><span>Linked devices → Link with phone number instead → enter the code.</span></div></li>
+      <li><div><b>Send .menu</b><span>The bot is now running on your number.</span></div></li>
+    </ol>
+  </section><section>
+    <h2>Questions</h2>
+    <details><summary>Is it safe to link my number?</summary><p>The bot is added as a linked device, the same way WhatsApp Web works. You can remove it any time from Settings → Linked devices.</p></details>
+    <details><summary>The code does not work</summary><p>Codes expire after about a minute. Tap Get pairing code again and enter the new one straight away. Make sure your WhatsApp is up to date.</p></details>
+    <details><summary>Does it cost anything?</summary><p>No. Linking and using the bot is free.</p></details>
+    <details><summary>How do I disconnect it?</summary><p>Open WhatsApp → Settings → Linked devices, tap the bot's session and choose Log out.</p></details>
+  </section></div>
+  </main>
+  <footer class="foot">
+    <div class="fgrid">
+      <div class="fc fbrand"><a class="brand" href="/" data-nav><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#crown"/></svg>KING OF BOTS</a><p>A free WhatsApp bot with 500+ commands, AI help and group tools. Link it to your number in under a minute.</p></div>
+      <div class="fc"><h4>Explore</h4><div class="fl"><a href="/" data-nav>Home</a><a href="/pair" data-nav>Link WhatsApp</a><a href="/create" data-nav>Create Bot</a><a href="/preview" data-nav>Preview</a><a href="/ai" data-nav>AI Support</a><a href="/commands" data-nav>Commands</a><a href="/learn" data-nav>Learn</a><a href="/docs" data-nav>Docs</a><a href="/support" data-nav>Support</a><a href="/admin" data-nav>Admin</a></div></div>
+      <div class="fc"><h4>Support</h4><div class="fsup" id="fsup"></div></div>
+    </div>
+    <div class="fcopy">Crafted by <b>RAUF</b> &middot; Team RAUF Legacy</div>
+  </footer>
+</div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe08a"/><stop offset="1" stop-color="#f0a21c"/></linearGradient>
+<symbol id="crown" viewBox="0 0 64 64"><path d="M6 46 L4 18 L19 30 L32 10 L45 30 L60 18 L58 46 Z" fill="url(#g)"/><rect x="6" y="48" width="52" height="8" rx="3" fill="url(#g)"/><circle cx="32" cy="10" r="4" fill="#19d3ff"/><circle cx="4" cy="18" r="3.5" fill="#2f7bff"/><circle cx="60" cy="18" r="3.5" fill="#2f7bff"/><circle cx="32" cy="38" r="4" fill="#2f7bff"/></symbol>
+</defs></svg>
+<script src="/site-config.js"></script>
+<script src="/assets/enhance.js"></script><script src="/assets/enhance2.js"></script><script src="/assets/enhance3.js"></script>
+<script src="/assets/pair.js"></script>
+<script src="/assets/site.js"></script>
+</body>
+</html>
