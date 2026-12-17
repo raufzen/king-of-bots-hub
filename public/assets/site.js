@@ -27,7 +27,7 @@
   sb.onclick=function(){setMusic(!snd)};
 
   // ---------- background naat (separate from effects): default ON, can be switched off; starts on first touch/click (browser rule)
-  au=new Audio('/assets/naat.mp3');au.loop=true;au.preload='auto';au.volume=.7;
+  au=new Audio('/assets/naat.mp3');au.loop=true;au.preload='none';au.volume=.7;
   var pl=document.createElement('div');pl.className='player';pl.innerHTML='<button type="button" id="pbtn" aria-label="Play or pause music"></button><div class="eq"><i></i><i></i><i></i><i></i><i></i></div><span>Naat Sharif</span>';document.body.appendChild(pl);
   function pstate(on){pl.classList.toggle('on',on);$('pbtn').textContent=on?'\u275A\u275A':'\u25B6'}
   function wire(){if(an||!ctx())return;try{var ms=ac.createMediaElementSource(au);an=ac.createAnalyser();an.fftSize=128;an.smoothingTimeConstant=.82;ms.connect(an);an.connect(ac.destination)}catch(e){an=null}}
@@ -36,7 +36,7 @@
   function setMusic(on){snd=on;lsS('snd',on?'1':'0');paint();on?play():stop()}
   ['pointerdown','touchstart','keydown','click'].forEach(function(ev){addEventListener(ev,function f(){if(snd&&!started)play();if(started)removeEventListener(ev,f)},{passive:true})});
   $('pbtn').onclick=function(e){e.stopPropagation();setMusic(au.paused)};
-  pstate(false);if(snd)play();
+  pstate(false); // audio loads and plays on the first tap/click only (browser autoplay rules + saves bandwidth)
   var TH=[['emerald','Emerald Aurora','#10b981','#5eead4','#064e3b'],['cyberpunk','Cyberpunk','#ff2bd6','#00f0ff','#fcee0a'],['hacker','Hacker Terminal','#00ff41','#39ff14','#000000'],['pro','Professional','#2563eb','#0ea5e9','#ffffff'],['royal','Royal Gold','#c9a227','#f5d76e','#0b0a08'],['midnight','Midnight Pro','#6366f1','#38bdf8','#0b1220'],['graphite','Graphite','#f4f4f5','#a1a1aa','#0e0e10'],['frost','Frost Glass','#7c3aed','#06b6d4','#eaf2ff']];
   function cols(){var c=getComputedStyle(R);return[c.getPropertyValue('--cyan').trim()||'#19d3ff',c.getPropertyValue('--blue').trim()||'#2f7bff']}
   var pal=cols();

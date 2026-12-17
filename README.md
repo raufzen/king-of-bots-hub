@@ -16,10 +16,22 @@ AI chat • Downloaders • Utilities • Fun & Games • Hub / Cluster panel �
 [![Status](https://img.shields.io/badge/Status-STABLE-22C55E?style=for-the-badge&logo=checkmarx&logoColor=white)](#)
 
 [![Repo](https://img.shields.io/badge/GitHub-raufzen%2Fking--of--bots--hub-181717?style=flat-square&logo=github)](https://github.com/raufzen/king-of-bots-hub)
+[![Live Site](https://img.shields.io/badge/Live%20Site-raufzenmd--bot.vercel.app-10B981?style=flat-square&logo=vercel&logoColor=white)](https://raufzenmd-bot.vercel.app/)
 [![KnightBot API Repo](https://img.shields.io/badge/KnightBot_API-113%20Endpoints-f7b733?style=flat-square&logo=github)](https://github.com/raufzen/knightbot-api)
 [![Version](https://img.shields.io/badge/Version-3.0.0%20STABLE-orange?style=flat-square)](#)
 
 </div>
+
+---
+
+## 🌐 Live Website
+
+Try the hosted panel at **https://raufzenmd-bot.vercel.app/** — get a WhatsApp bot pairing code, browse 500+ commands, read the WhatsApp MD bot guides and manage your bot.
+
+- [Link WhatsApp with a pairing code](https://raufzenmd-bot.vercel.app/pair)
+- [WhatsApp bot commands](https://raufzenmd-bot.vercel.app/commands)
+- [What is a WhatsApp MD bot?](https://raufzenmd-bot.vercel.app/whatsapp-md-bot)
+- [WhatsApp group bot commands](https://raufzenmd-bot.vercel.app/whatsapp-group-bot-commands)
 
 ---
 
