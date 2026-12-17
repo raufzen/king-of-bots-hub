@@ -29,6 +29,7 @@ AI chat • Downloaders • Utilities • Fun & Games • Hub / Cluster panel �
 Try the hosted panel at **https://raufzenmd-bot.vercel.app/** — get a WhatsApp bot pairing code, browse 500+ commands, read the WhatsApp MD bot guides and manage your bot.
 
 - [Link WhatsApp with a pairing code](https://raufzenmd-bot.vercel.app/pair)
+- [How to link a WhatsApp bot with a pairing code](https://raufzenmd-bot.vercel.app/how-to-link-whatsapp-bot)
 - [WhatsApp bot commands](https://raufzenmd-bot.vercel.app/commands)
 - [What is a WhatsApp MD bot?](https://raufzenmd-bot.vercel.app/whatsapp-md-bot)
 - [WhatsApp group bot commands](https://raufzenmd-bot.vercel.app/whatsapp-group-bot-commands)
